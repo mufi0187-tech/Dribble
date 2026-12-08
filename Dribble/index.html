@@ -1,0 +1,555 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dribbble Clone | Creative Inspiration</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+</head>
+
+<body class="bg-dark">
+
+    <!-- NAVIGATION BAR -->
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-black sticky-top">
+
+        <div class="container-fluid">
+
+            <a class="navbar-brand fw-bold text-info fs-3" href="#home">
+                Dribbble.
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarNav"
+                aria-controls="navbarNav"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+
+                <ul class="navbar-nav me-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#trending">Shots</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#designers">Designers</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#designers">Teams</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#community">Community</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Jobs</a>
+                    </li>
+
+                </ul>
+
+                <div class="d-flex gap-2 my-2 my-lg-0">
+
+                    <a href="#contact" class="btn btn-outline-light">
+                        Sign In
+                    </a>
+
+                    <a href="#community" class="btn btn-danger">
+                        Sign Up
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <!-- HERO SECTION -->
+
+    <div class="container-fluid bg-dark text-white text-center py-5" id="home">
+
+        <div class="container py-4">
+
+            <span class="badge rounded-pill bg-primary mb-3 p-2">
+                Welcome to the Creative World
+            </span>
+
+            <h1 class="display-3 fw-bold mt-3">
+
+                Discover Designs <br>
+
+                That <span class="text-info">Inspire.</span>
+
+            </h1>
+
+            <p class="lead text-secondary mt-3">
+
+                Explore creative ideas, discover talented designers
+                and find inspiration for your next big project.
+
+            </p>
+
+
+            <!-- SEARCH BAR -->
+
+            <div class="row justify-content-center mt-4">
+
+                <div class="col-md-7">
+
+                    <div class="input-group input-group-lg">
+
+                        <input type="text"
+                            class="form-control"
+                            placeholder="Search for designs, ideas..."
+                            aria-label="Search designs">
+
+                        <button class="btn btn-primary" type="button">
+                            Search
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- HERO BUTTONS -->
+
+            <div class="mt-4">
+
+                <a href="#trending" class="btn btn-danger btn-lg me-2">
+                    Explore Designs
+                </a>
+
+                <a href="#community" class="btn btn-outline-light btn-lg">
+                    Join Community
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- TRENDING DESIGNS SECTION -->
+
+    <div class="container-fluid bg-dark text-white py-5" id="trending">
+
+        <div class="container">
+
+            <div class="d-flex justify-content-between align-items-center mb-4">
+
+                <h2 class="fw-bold">
+
+                    Trending <span class="text-info">Designs.</span>
+
+                </h2>
+
+                <a href="#trending" class="btn btn-outline-info">
+                    View All
+                </a>
+
+            </div>
+
+
+            <div class="row row-cols-1 row-cols-md-3 g-4">
+
+
+                <!-- CARD 1 -->
+
+                <div class="col">
+
+                    <div class="card bg-secondary text-white h-100 shadow-lg">
+
+                        <div class="ratio ratio-4x3">
+
+                            <img
+                                src="https://images.unsplash.com/photo-1558655146-9f40138edfeb"
+                                class="w-100 h-100 object-fit-cover"
+                                alt="Creative branding design">
+
+                        </div>
+
+                        <div class="card-body">
+
+                            <h5 class="card-title fw-bold">
+                                Creative Branding
+                            </h5>
+
+                            <p class="card-text">
+                                Modern and colourful brand identity.
+                            </p>
+
+                            <span class="badge bg-danger">
+                                Branding
+                            </span>
+
+                            <span class="float-end">
+                                ♡ 245
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CARD 2 -->
+
+                <div class="col">
+
+                    <div class="card bg-secondary text-white h-100 shadow-lg">
+
+                        <div class="ratio ratio-4x3">
+
+                            <img
+                                src="https://images.unsplash.com/photo-1559028012-481c04fa702d"
+                                class="w-100 h-100 object-fit-cover"
+                                alt="Website design">
+
+                        </div>
+
+                        <div class="card-body">
+
+                            <h5 class="card-title fw-bold">
+                                Website Exploration
+                            </h5>
+
+                            <p class="card-text">
+                                Beautiful layouts for modern websites.
+                            </p>
+
+                            <span class="badge bg-primary">
+                                UI Design
+                            </span>
+
+                            <span class="float-end">
+                                ♡ 189
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CARD 3 -->
+
+                <div class="col">
+
+                    <div class="card bg-secondary text-white h-100 shadow-lg">
+
+                        <div class="ratio ratio-4x3">
+
+                            <img
+                                src="https://images.unsplash.com/photo-1557683316-973673baf926"
+                                class="w-100 h-100 object-fit-cover"
+                                alt="Abstract digital artwork">
+
+                        </div>
+
+                        <div class="card-body">
+
+                            <h5 class="card-title fw-bold">
+                                Abstract Art
+                            </h5>
+
+                            <p class="card-text">
+                                Explore vibrant digital artwork.
+                            </p>
+
+                            <span class="badge bg-warning text-dark">
+                                Illustration
+                            </span>
+
+                            <span class="float-end">
+                                ♡ 320
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- FEATURED DESIGNERS SECTION -->
+
+    <div class="container-fluid bg-dark text-white py-5" id="designers">
+
+        <div class="container">
+
+            <h2 class="fw-bold text-center mb-2">
+
+                Meet Our <span class="text-info">Creators.</span>
+
+            </h2>
+
+            <p class="text-secondary text-center mb-5">
+
+                Discover talented people behind amazing designs.
+
+            </p>
+
+
+            <div class="row row-cols-1 row-cols-md-3 g-4">
+
+
+                <!-- DESIGNER 1 -->
+
+                <div class="col">
+
+                    <div class="card bg-secondary text-white text-center p-3 h-100 shadow-lg">
+
+                        <img
+                            src="https://i.pravatar.cc/150?img=47"
+                            class="rounded-circle mx-auto mb-3"
+                            width="100"
+                            height="100"
+                            alt="Alex Morgan">
+
+                        <h5 class="fw-bold">
+                            Alex Morgan
+                        </h5>
+
+                        <p class="text-light">
+                            UI/UX Designer
+                        </p>
+
+                        <button class="btn btn-outline-info">
+                            Follow
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- DESIGNER 2 -->
+
+                <div class="col">
+
+                    <div class="card bg-secondary text-white text-center p-3 h-100 shadow-lg">
+
+                        <img
+                            src="https://i.pravatar.cc/150?img=44"
+                            class="rounded-circle mx-auto mb-3"
+                            width="100"
+                            height="100"
+                            alt="Sophia Lee">
+
+                        <h5 class="fw-bold">
+                            Sophia Lee
+                        </h5>
+
+                        <p class="text-light">
+                            Graphic Designer
+                        </p>
+
+                        <button class="btn btn-outline-danger">
+                            Follow
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- DESIGNER 3 -->
+
+                <div class="col">
+
+                    <div class="card bg-secondary text-white text-center p-3 h-100 shadow-lg">
+
+                        <img
+                            src="https://i.pravatar.cc/150?img=12"
+                            class="rounded-circle mx-auto mb-3"
+                            width="100"
+                            height="100"
+                            alt="Daniel Smith">
+
+                        <h5 class="fw-bold">
+                            Daniel Smith
+                        </h5>
+
+                        <p class="text-light">
+                            Digital Artist
+                        </p>
+
+                        <button class="btn btn-outline-warning">
+                            Follow
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- COMMUNITY SECTION -->
+
+    <div class="container-fluid bg-dark text-white text-center py-5" id="community">
+
+        <div class="container bg-secondary rounded-4 p-5">
+
+            <h2 class="fw-bold">
+                Ready to Get <span class="text-warning">Creative?</span>
+            </h2>
+
+            <p class="text-light mt-3">
+                Explore new ideas and connect with creative minds.
+            </p>
+
+            <a href="#designers" class="btn btn-danger btn-lg mt-3">
+                Discover Creators
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <!-- FOOTER SECTION -->
+
+    <footer class="container-fluid bg-black text-white py-5" id="contact">
+
+        <div class="container">
+
+            <div class="row">
+
+
+                <!-- BRAND -->
+
+                <div class="col-md-4 mb-4">
+
+                    <h2 class="fw-bold text-info">
+                        Dribbble.
+                    </h2>
+
+                    <p class="text-secondary">
+                        A creative space where imagination
+                        meets inspiration.
+                    </p>
+
+                </div>
+
+
+                <!-- QUICK LINKS -->
+
+                <div class="col-md-4 mb-4">
+
+                    <h5 class="text-warning fw-bold">
+                        Quick Links
+                    </h5>
+
+                    <ul class="list-unstyled">
+
+                        <li class="mb-2">
+                            <a href="#home" class="text-white text-decoration-none">
+                                Home
+                            </a>
+                        </li>
+
+                        <li class="mb-2">
+                            <a href="#trending" class="text-white text-decoration-none">
+                                Explore
+                            </a>
+                        </li>
+
+                        <li class="mb-2">
+                            <a href="#designers" class="text-white text-decoration-none">
+                                Designers
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#community" class="text-white text-decoration-none">
+                                Community
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+
+                <!-- CONTACT -->
+
+                <div class="col-md-4 mb-4">
+
+                    <h5 class="text-danger fw-bold">
+                        Stay Creative
+                    </h5>
+
+                    <p class="text-secondary">
+                        Keep exploring. Keep creating.
+                    </p>
+
+                    <a href="#home" class="btn btn-outline-info">
+                        Back to Top
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <hr class="border-secondary">
+
+
+            <!-- COPYRIGHT -->
+
+            <div class="text-center">
+
+                <p class="text-secondary mb-0">
+
+                    © 2026 Dribbble Clone | Created by Mufeedha Hamid
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- BOOTSTRAP JAVASCRIPT -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
